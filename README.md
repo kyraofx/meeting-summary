@@ -97,24 +97,6 @@ python3 -m pytest tests/ -v
 
 ### Software Testing
 
-| Component | Tests Passed |
-|---|---:|
-| Data models | 5/5 |
-| Technical metrics | 12/12 |
-| Analysis engine | 9/9 |
-| Export functionality | 5/5 |
-| **Total** | **31/31** |
-
-### LLM Evaluation
-
-| Evaluation Metric | Result |
-|---|---:|
-| Meetings evaluated | 4 |
-| Participant identification | 20/20 |
-| Action item extraction | 16/16 |
-| Owner accuracy | 100% |
-| Deadline accuracy | 100% |
-
 All software tests passed locally. LLM evaluation was conducted manually using synthetic meeting transcripts across development versions. One additional meeting was excluded due to an incorrect input submission.
 
 These preliminary results are not representative of general model accuracy.
