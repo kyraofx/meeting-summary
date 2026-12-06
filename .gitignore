@@ -1,0 +1,36 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.azure/
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system
+.DS_Store
+
+# Local data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Private meeting transcripts
+private/
+uploads/
+outputs/

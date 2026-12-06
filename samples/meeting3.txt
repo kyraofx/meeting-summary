@@ -1,0 +1,43 @@
+Meeting: Customer Portal Launch Planning
+Date: December 1, 2026
+
+Participants:
+Olivia — Product Manager
+James — Backend Engineer
+Emma — Frontend Engineer
+Noah — UX Designer
+Ava — QA Engineer
+Lucas — Marketing Manager
+Isabella — Customer Success Manager
+
+Olivia: Our goal is to launch the new customer portal on January 15, 2027. Today we need to confirm responsibilities and identify launch blockers.
+
+James: The authentication system is nearly complete. I'll finish the API integration by December 11, 2026.
+
+Emma: I'll complete the account dashboard and responsive interface by December 16, 2026.
+
+Noah: I'll deliver the final design specifications by December 8, 2026.
+
+Ava: Once the frontend is ready, I'll complete the functional testing report by December 22, 2026.
+
+Lucas: I'll prepare the launch announcement and email campaign by January 5, 2027.
+
+Isabella: I'll create customer onboarding documentation by January 8, 2027.
+
+Olivia: I'll prepare the launch readiness checklist by December 23, 2026.
+
+James: Should we include social login in the first release?
+
+Emma: That would introduce additional development work.
+
+Olivia: No. We've decided to exclude social login from the initial release. The first version will support email-based authentication only.
+
+Ava: We also need to determine whether the system meets our expected load requirements. We don't have an approved load-testing plan yet.
+
+Isabella: Customer migration is another unresolved issue. We need to confirm how existing customers will access the new portal.
+
+Olivia: The January 15 launch remains our target, but final production approval depends on QA results and security review. We've approved the initial feature scope and assigned responsibilities.
+
+Lucas: Delays in development could affect the marketing timeline.
+
+Olivia: Agreed. Our next progress meeting will be December 17, 2026.

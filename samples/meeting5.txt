@@ -1,0 +1,22 @@
+Meeting: Internal Reporting Discussion
+Date: December 3, 2026
+
+Taylor: I've been thinking about whether we could improve our weekly reporting process. It seems like we spend too much time collecting information from different spreadsheets.
+
+Jordan: I agree. Perhaps we could automate some of the data collection, but I'm not sure which tools would work.
+
+Taylor: We could explore using an AI assistant or a traditional automation workflow.
+
+Jordan: That sounds interesting. We would need to understand the security implications before connecting anything to our internal systems.
+
+Taylor: Someone should probably investigate the available options.
+
+Jordan: We should also think about whether the existing reporting process actually needs to change.
+
+Taylor: True. I don't want us to purchase software before understanding the problem.
+
+Jordan: Maybe we can discuss this with the wider team sometime.
+
+Taylor: That makes sense. Let's leave it as an open discussion for now. We're not approving any changes or assigning formal responsibilities today.
+
+Jordan: Agreed.

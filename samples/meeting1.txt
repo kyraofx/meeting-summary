@@ -1,0 +1,47 @@
+Meeting: AI Customer Support Automation
+Date: November 30, 2026
+Participants: Sarah (Project Manager), Alex (AI Engineer), Maya (Operations Manager), Daniel (Finance Manager), Emily (Customer Support Lead)
+
+Sarah: Thanks for joining everyone. Today we need to finalize the scope of our AI customer support automation project and agree on the next steps.
+
+Emily: Our support team currently receives approximately 1,200 customer inquiries per week. Around 40 percent are repetitive questions about order status, refunds and account access. The team is spending too much time responding to the same questions.
+
+Alex: I propose building an AI assistant that categorizes incoming inquiries and generates suggested responses. Initially, I recommend keeping a human approval step rather than allowing the system to send responses automatically.
+
+Maya: I agree. We should prioritize reliability before full automation. Could we integrate the assistant with our existing customer support platform?
+
+Alex: Yes, the platform provides a REST API. However, I still need to confirm its rate limits and authentication requirements.
+
+Daniel: What is the estimated cost?
+
+Alex: My preliminary estimate is between $150 and $250 per month in API and infrastructure costs, depending on usage. We need actual usage data before making a reliable estimate.
+
+Daniel: That sounds reasonable, but I would like to see a detailed cost breakdown before we approve a production rollout.
+
+Sarah: Let's approve a limited pilot instead. We'll use historical customer inquiries and avoid connecting the system to live customer accounts during the initial testing phase.
+
+Emily: I can prepare 200 anonymized customer inquiries for testing by December 3.
+
+Alex: Great. I'll build the initial prototype by December 7. It will include inquiry classification, response generation and a human approval step.
+
+Maya: We should establish evaluation criteria. I suggest measuring classification accuracy, response quality and average processing time.
+
+Sarah: Agreed. Maya, please prepare the evaluation criteria by December 4.
+
+Daniel: I'll review the projected operating costs by December 8.
+
+Emily: One concern is how the system will handle angry customers or sensitive refund disputes.
+
+Alex: We could route those cases directly to a human agent. However, we still need to define exactly which categories require escalation.
+
+Sarah: Let's leave the escalation policy open for now. We'll discuss it in our next meeting.
+
+Maya: What about customer data retention? We need to make sure sensitive information isn't stored unnecessarily.
+
+Sarah: That's another outstanding issue. We need to review the company's data privacy requirements before connecting the system to production.
+
+Daniel: Are we committing to a full launch in December?
+
+Sarah: No. We are only approving the pilot. A production launch will depend on the evaluation results, security review and budget approval.
+
+Sarah: To summarize, we have agreed to build a limited AI-assisted customer support pilot using anonymized historical data and human approval. Our next meeting will be on December 9 to review the prototype and evaluation results.
